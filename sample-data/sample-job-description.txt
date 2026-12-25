@@ -1,0 +1,25 @@
+Junior Full Stack Developer
+Company: Example Tech Pvt Ltd
+Location: Bengaluru / Remote
+
+We are hiring a Junior Full Stack Developer to build modern web applications with a small product team.
+
+Responsibilities:
+- Build responsive user interfaces with React.js and modern CSS.
+- Develop REST APIs using Node.js and Express.js.
+- Work with MongoDB and design simple, scalable data models.
+- Write clean, maintainable JavaScript/TypeScript code.
+- Collaborate using Git, GitHub, code reviews, and agile practices.
+- Troubleshoot bugs and improve application performance.
+
+Requirements:
+- Strong JavaScript fundamentals and ES6+.
+- React.js experience with hooks and component architecture.
+- Node.js, Express.js, and REST API design.
+- MongoDB or relational database experience.
+- Git workflow and basic testing awareness.
+- Good communication and problem-solving skills.
+
+Preferred:
+- TypeScript, Tailwind CSS, Docker, AWS, GraphQL, CI/CD.
+- Personal projects or internships in web development.
