@@ -192,7 +192,21 @@ npm run build
 
 ## Deployment
 
-Recommended deployment:
+### Render (one-click blueprint)
+
+This repo includes `render.yaml`, which provisions a backend web service and a static frontend site.
+
+1. Push the repo to GitHub.
+2. In [Render](https://render.com), choose **New > Blueprint** and connect the repo.
+3. Create a free **MongoDB Atlas** cluster and copy its connection string.
+4. When Render prompts for env vars, set:
+   - `MONGODB_URI` — MongoDB Atlas connection string
+   - `GEMINI_API_KEY` — your Gemini API key
+   - `CLIENT_URL` — the frontend URL Render assigns (e.g. `https://ai-career-copilot-web.onrender.com`)
+   - `VITE_API_URL` — the backend URL Render assigns (e.g. `https://ai-career-copilot-api.onrender.com`)
+5. Deploy. Note: Render free web services sleep after inactivity, so the first request may take ~30s.
+
+### Manual deployment
 
 1. Deploy backend to Render, Railway, Fly.io, or a Node host.
 2. Set all backend environment variables in the host dashboard.
